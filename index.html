@@ -1,26 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>User Name</title>
+    <title>Session Example</title>
 </head>
 <body>
 
-    <h2>Enter User Name</h2>
+<h2>Enter User Name</h2>
 
-    <form action="cookieForm.jsp" method="post">
-
-        <label>User Name:</label>
-        <input type="text" name="username" required>
-
-        <br><br>
-
-        <input type="submit" value="Save User Name">
-
-    </form>
-
-    <br>
-
-    <a href="getCookie.jsp">View Saved User Name</a>
+<form action="setSession.jsp" method="post">
+    User Name:
+    <input type="text" name="username" required>
+    <input type="submit" value="Submit">
+</form>
 
 </body>
 </html>
